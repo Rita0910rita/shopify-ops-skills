@@ -23,3 +23,9 @@ Help a merchant decide which product facts need correction before sending shoppe
 ## Report
 
 Lead with the most important decision and affected option. Prioritize risks of buying the wrong item or paying an unexpected amount over optional copy improvements. For each finding give the shopper's risk, evidence, proposed action, and a concrete retest. When facts conflict, ask the merchant to verify the source of truth before offering factual replacement copy. Keep a clean result short and say which checks remain open.
+
+## Try it
+
+Use [the fictional product page](examples/demo.md). Ask “Can we send paid traffic to this variant? What should we fix and how can we check it?”
+
+The prices agree. Confirm the pack contents before promoting the two-pack. Resolve the conflict against a packing record, then switch variants and verify that the text follows the selection. Leave the unreadable image and single pack unverified.

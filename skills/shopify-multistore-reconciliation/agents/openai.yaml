@@ -1,0 +1,3 @@
+interface:
+  display_name: "Multi-store Reconciliation"
+  short_description: "Reconcile store reports against daily ledger entries"

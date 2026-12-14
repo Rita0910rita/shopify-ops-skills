@@ -1,0 +1,4 @@
+cutoff_date,market,variant_key,planned_date,verified_live_date,readiness,exception,sellable_units,goal_units,window_days,units_sold_in_window
+2025-06-10,US,vase_tall,2025-06-09,,fail,Shipping unavailable for selected variant,40,35,7,
+2025-06-10,US,tray_small,2025-06-08,2025-06-08,pass,,36,70,7,21
+2025-06-10,US,tray_large,2025-06-04,2025-06-04,pass,,50,84,7,90

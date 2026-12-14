@@ -1,0 +1,4 @@
+sku,currency,units,gross,discounts,shipping_income,refunds,net_cogs,fulfillment,fees,return_costs,ad_cost
+CUP,USD,10,400,50,10,30,150,60,15,5,80
+BOX,USD,5,200,10,0,0,100,35,10,0,55
+LID,USD,4,60,0,0,0,,10,2,0,

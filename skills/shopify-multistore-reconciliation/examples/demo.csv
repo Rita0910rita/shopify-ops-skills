@@ -1,0 +1,9 @@
+shop,domain,currency,timezone,local_date,metric,source_status,source_value,ledger_status,ledger_value
+North,north.example,USD,America/New_York,2025-03-16,gross_sales,ok,1250.00,recorded,1250.00
+North,north.example,USD,America/New_York,2025-03-16,signed_discounts,ok,0.00,recorded,0.00
+North,north.example,USD,America/New_York,2025-03-16,signed_merchandise_returns,ok,-45.00,manual,0.00
+North,north.example,USD,America/New_York,2025-03-16,orders,ok,12,blank,
+South,south.example,CAD,America/Toronto,2025-03-16,gross_sales,ok,970.00,recorded,970.00
+South,south.example,CAD,America/Toronto,2025-03-16,signed_discounts,ok,-20.00,recorded,-20.00
+South,south.example,CAD,America/Toronto,2025-03-16,signed_merchandise_returns,failed,,recorded,0.00
+South,south.example,CAD,America/Toronto,2025-03-16,orders,ok,8,recorded,8

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Daily Sales Diagnostics"
+  short_description: "Trace a daily sales change back to individual SKUs"

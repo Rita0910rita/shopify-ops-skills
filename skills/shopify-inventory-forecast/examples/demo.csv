@@ -1,0 +1,4 @@
+location,sku,history_days,in_stock_days,eligible_units_ordered,available_units,confirmed_inbound_units,receipt_day,lead_days,review_days,safety_days,minimum_order_units,pack_size
+Main,A,14,14,140,55,30,8,7,7,2,24,12
+Main,B,14,12,48,60,50,17,7,7,2,10,6
+Main,C,14,0,,18,0,,7,7,2,10,5

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Launch Tracker"
+  short_description: "Check launch readiness, sales pace and stock gaps"

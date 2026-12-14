@@ -1,0 +1,5 @@
+start_date,end_date,currency,campaign_key,campaign_type,intent,cost,clicks,purchases,purchase_value,reporting_status
+2025-09-01,2025-09-14,USD,brand,Search,brand,100,150,18,900,verified
+2025-09-01,2025-09-14,USD,generic,Search,generic,400,600,12,720,verified
+2025-09-01,2025-09-14,USD,catalog,Shopping,mixed,250,450,15,1050,verified
+2025-09-01,2025-09-14,USD,discovery,Performance Max,mixed,120,200,,,missing_purchases

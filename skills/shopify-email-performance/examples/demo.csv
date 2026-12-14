@@ -1,0 +1,7 @@
+start_date,end_date,currency,kind,message_key,audience,delivered,unique_clickers,unsubscribes,attributed_revenue
+2025-03-31,2025-04-06,USD,campaign,digest,subscribers,8000,320,8,3200
+2025-03-31,2025-04-06,USD,campaign,offer,returning,2000,180,4,1800
+2025-03-31,2025-04-06,USD,flow,welcome,new,1000,100,1,1500
+2025-04-07,2025-04-13,USD,campaign,digest,subscribers,10000,300,35,2400
+2025-04-07,2025-04-13,USD,campaign,offer,returning,2500,200,5,1600
+2025-04-07,2025-04-13,USD,flow,welcome,new,1000,110,2,1760

@@ -1,0 +1,3 @@
+interface:
+  display_name: "SKU Profitability"
+  short_description: "Check SKU contribution after costs and discounts"

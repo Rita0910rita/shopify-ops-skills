@@ -1,0 +1,3 @@
+interface:
+  display_name: "Inventory Forecast"
+  short_description: "Forecast stock gaps before the next delivery"

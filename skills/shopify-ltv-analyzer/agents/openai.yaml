@@ -1,0 +1,3 @@
+interface:
+  display_name: "Customer LTV and Retention"
+  short_description: "Track repeat purchases and acquisition cost recovery"

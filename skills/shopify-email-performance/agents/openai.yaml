@@ -1,0 +1,3 @@
+interface:
+  display_name: "Email Performance"
+  short_description: "Compare email campaigns and automated flows"
