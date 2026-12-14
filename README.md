@@ -1,47 +1,58 @@
-# Shopify Ops Skills
+Shopify Ops Skills
 
-**Shopify 独立站运营工具箱** · [English](#english)
+面向 Shopify 独立站运营团队的 AI 技能库
+[English](README.md) · [试用商品页巡检](#试用商品页巡检) · [技能目录](#技能目录)
 
-商品页写着「两件装」，包装清单却只列了一件。上线投广告之前，先查清买家到底会收到什么。
+上新前，哪些信息容易让买家下错单？怎么复盘归因销售下滑？大促结束后，卖得最好的商品到底赚了多少？
 
-## 商品页巡检
+我把运营 Shopify 独立站时常用的检查清单和分析方法，整理成 AI 助手可以执行的 Skills。每个 Skill 聚焦一个运营问题，帮你找到判断依据，决定下一步先做什么。
 
-[shopify-product-audit](skills/shopify-product-audit/SKILL.md) 会核对选中的商品规格、价格、包装清单和适配条件，按购买风险列出证据、修改建议和复测步骤。它只读页面，不修改店铺，无需后台密钥。
+从[商品页巡检](skills/shopify-product-audit/SKILL.md)开始。提供公开商品链接、截图或页面文字，AI 助手会核对当前选中的款式、价格和包装清单，指出信息冲突的位置，并给出修改和复测建议。巡检只读，无需后台密钥，也不会修改店铺。
 
-**试用方法**　将本仓库下载并解压，用 Codex 打开项目文件夹。复制下面的示例即可试用，无需连接店铺。
+🧩 Skills 目录
 
-```text
-请读取 skills/shopify-product-audit/SKILL.md，按其中的流程巡检这段模拟商品页。
-这款商品可以开始投广告吗？请按优先级给出修改和复测建议。
+| Skill | 运营问题 | 预期产出 | 状态 |
+| :--- | :--- | :--- | :---: |
+| 🔍 **商品页巡检** | 买家选了两件装，包装清单也对应两件装吗？ | 按风险排序的冲突清单，附页面原文、修改建议和复测步骤 | 🟢 可试用 |
+| 📊 **每日销售异常诊断** | 哪些 SKU 拉低了昨天的销售额？ | 各 SKU 的销售额变动及其对总额的影响，附流量、转化率和库存排查清单 | 🟡 规划中 |
+| 👥 **客户 LTV 与复购分析** | 不同渠道带来的新客，多久能赚回获客成本？ | 按首购月和渠道对比复购率、人均累计贡献毛利和回本周期 | 🟡 规划中 |
+| 💰 **单品利润分析** | 畅销款打折后，每卖一件还能赚多少？ | 逐 SKU 拆解折扣、退款、商品成本和履约费用，计算单件贡献毛利，标明成本缺项 | 🟡 规划中 |
+| 📈 **自动化经营周报** | 本周离目标还有多远，下周优先做什么？ | 目标达成率、周环比、主要变化来源和按影响排序的行动清单 | 🟡 规划中 |
+| 📦 **商品组合分析（Bundle）** | 哪些商品经常被一起购买，值得搭配销售？ | 常见搭配、共同购买订单数、连带购买率和待测试的套装建议 | 🟡 规划中 |
+| ✍️ **SEO / GEO 博客写作** | 买家下单前会问什么，哪些问题值得写成文章？ | 面向搜索和 AI 问答的选题、文章初稿、产品信息出处和内链建议 | 🟡 规划中 |
+| 💬 **客户之声分析（VOC）** | 评论里反复出现哪些问题？ | 按主题统计反馈次数，附脱敏评论摘录及产品或页面改进建议 | 🟡 规划中 |
 
-美国站 · Travel Mug · 已选 2-pack / Blue，另有 1-pack 未打开
-选项区   2 mugs · USD 36
-购买按钮 Add to cart · USD 36
-包装清单 2-pack includes 1 mug and 1 lid
-规格图   看不清文字
-```
+---
 
-**示例判断**　先核实蓝色两件装的实际装箱数量。两个位置的价格一致，但商品数量冲突。根据装箱记录修正文案，再切换单件装和两件装，核对包装清单是否同步更新。模糊的规格图和未打开的单件装仍待核查。
+> 🟢 可试用 · 🔵 开发中 · 🟡 规划中
+>
+> 本项目将持续更新，欢迎通过 Issues 提出功能需求、使用反馈和改进建议。
 
-使用自己的商品时，把示例换成公开商品链接、截图或页面文字，注明目标市场和要检查的款式。链接巡检需要助手能够访问页面。请遮挡个人信息和后台数据。
+试用商品页巡检
 
-## English
+下载并解压仓库，用 Codex 打开包含 `README.md` 的文件夹
 
-**Check the product page before sending paid traffic.** [Shopify Product Audit](skills/shopify-product-audit/SKILL.md) compares what shoppers select with the price, pack contents and compatibility details they see. It identifies conflicts, cites the evidence and suggests how to verify a fix.
+仓库结构
+下图包含规划中的目录。目前 `skills/` 下已提供 `shopify-product-audit`。
 
-Download and extract the repository, open the folder in Codex and try this prompt with the fictional listing below.
+## 📁 仓库结构
 
-```text
-Read skills/shopify-product-audit/SKILL.md and review this listing before launch.
-Which issues should I fix first, and how should I verify each change?
+以下为项目规划，包含尚未发布的技能和配套资料。
 
-US store · Travel Mug · selected 2-pack / Blue · 1-pack not inspected
-Selector     2 mugs · USD 36
-Buy button   Add to cart · USD 36
-In the box   2-pack includes 1 mug and 1 lid
-Specs image  Illegible
-```
-
-The prices agree. Verify the actual pack contents before editing the listing. Retest both pack sizes after the fix. The blurry image and the uninspected option remain open.
-
-Replace the sample with a public product URL, redacted screenshots or page text. Include the market and selected variant. Live URLs require browsing access. The skill is read-only and needs no store credentials.
+shopify-ops-skills/
+├── README.md                      # 英文项目首页
+├── README.zh-CN.md                # 中文项目介绍
+├── LICENSE                        # 项目许可证（待选定）
+├── skills/                        # 独立站运营技能
+│   ├── shopify-product-audit/     # 商品页巡检
+│   ├── shopify-daily-analyst/     # 每日销售异常诊断
+│   ├── shopify-ltv-analyzer/      # 客户 LTV 与复购分析
+│   ├── shopify-profit-analyzer/   # 单品利润分析
+│   ├── shopify-weekly-report/     # 自动化经营周报
+│   ├── shopify-bundle-analyzer/   # 商品组合分析（Bundle）
+│   ├── shopify-seo-blog/          # SEO / GEO 博客写作
+│   └── shopify-voc-analyzer/      # 客户之声分析（VOC）
+├── examples/                      # 模拟数据与示例报告
+├── templates/                     # 数据导入模板
+├── screenshots/                   # 效果截图
+└── docs/                          # 使用教程
