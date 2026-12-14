@@ -1,0 +1,3 @@
+interface:
+  display_name: "Shopify Product Audit"
+  short_description: "Review product pages for conflicting variant details"
